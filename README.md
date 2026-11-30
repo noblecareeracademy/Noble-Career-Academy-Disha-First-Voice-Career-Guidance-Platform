@@ -1,0 +1,2 @@
+# Noble-Career-Academy-Disha-First-Voice-Career-Guidance-Platform
+Noble Career Academy Disha First Voice Career Guidance Platform and First Multilingual Career Mentor.  Our Focus: The Rural Career Guidance Deficit In India, secondary and higher secondary students outside major urban centers face a severe lack of structured career guidance. We have enough talent but we need to guide right student for right job.
